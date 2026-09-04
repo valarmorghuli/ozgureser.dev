@@ -73,7 +73,7 @@ header {
 
 .path {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: .1em;
   color: var(--fg-dim);
   margin-bottom: var(--s3);
@@ -83,7 +83,7 @@ header {
 .name {
   margin: 0;
   font-weight: 700;
-  font-size: clamp(24px, 8vw, 34px);
+  font-size: clamp(26px, 8.5vw, 42px);
   line-height: 1.03;
   letter-spacing: -.02em;
   color: var(--fg-strong);
@@ -111,11 +111,11 @@ header {
   gap: var(--s2);
   margin-top: var(--s4);
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .chip {
-  padding: 6px var(--s3);
+  padding: 7px var(--s3);
   border-radius: 6px;
   border: 1px solid var(--border);
   color: var(--fg-dim);
@@ -149,7 +149,7 @@ header {
    mapped Turkish i -> I instead of İ, which would misspell SİSTEM / SERVİS */
 .skillgroup-label {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: .16em;
   color: var(--fg-faint);
 }
@@ -162,8 +162,8 @@ header {
 
 .badge {
   font-family: var(--mono);
-  font-size: 13px;
-  padding: 7px var(--s3);
+  font-size: 15px;
+  padding: 8px var(--s3);
   border-radius: 6px;
   background: var(--pill);
   color: var(--fg);
@@ -186,13 +186,13 @@ header {
 }
 
 .edu-title {
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 600;
   color: var(--fg-strong);
 }
 
 .edu-desc {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.55;
   color: var(--fg-dim);
   margin-top: var(--s1);
@@ -201,7 +201,7 @@ header {
 /* an annotation on the row, not an object in it */
 .tag {
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: .08em;
   color: var(--fg-faint);
   white-space: nowrap;
@@ -211,7 +211,7 @@ header {
   display: flex;
   flex-direction: column;
   gap: var(--s3);
-  font-size: 15px;
+  font-size: 16px;
   font-family: var(--mono);
 }
 
@@ -221,10 +221,6 @@ header {
   gap: var(--s3);
 }
 
-.contact-row .label {
-  color: var(--fg-faint);
-}
-
 footer {
   margin-top: var(--s6);
   display: flex;
@@ -232,7 +228,7 @@ footer {
   gap: var(--s2);
   justify-content: space-between;
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 13px;
   color: var(--fg-faint);
 }
 
@@ -262,7 +258,7 @@ footer {
   background: var(--pill);
   color: var(--fg-strong);
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 @media (max-width: 560px) {
@@ -295,20 +291,20 @@ footer {
   }
 
   .contact {
-    font-size: 14px;
+    font-size: 15px;
     overflow-wrap: anywhere;
   }
 
   .badge {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .facts {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .edu-desc {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   footer {
