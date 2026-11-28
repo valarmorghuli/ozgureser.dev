@@ -42,11 +42,13 @@ body {
 
 a {
   color: var(--fg-strong);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--fg-faint);
+  text-underline-offset: 3px;
 }
 
 a:hover {
-  text-decoration: underline;
+  text-decoration-color: currentcolor;
 }
 
 a:focus-visible {
@@ -54,6 +56,24 @@ a:focus-visible {
   outline-offset: 3px;
   border-radius: 2px;
 }
+
+/*a {
+  color: var(--fg-strong);
+  text-decoration: underline;
+  text-decoration-color: var(--fg-faint);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--fg-strong);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--fg-strong);
+  outline-offset: 3px;
+  border-radius: 2px;
+}*/
 
 .page {
   min-height: 100dvh;
@@ -149,7 +169,7 @@ header {
    mapped Turkish i -> I instead of İ, which would misspell SİSTEM / SERVİS */
 .skillgroup-label {
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: .16em;
   color: var(--fg-faint);
 }
@@ -179,7 +199,7 @@ header {
 .edu-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  /*justify-content: space-between;*/
   gap: var(--s3);
   border-top: 1px solid var(--line);
   padding-top: var(--s4);
@@ -196,15 +216,24 @@ header {
   line-height: 1.55;
   color: var(--fg-dim);
   margin-top: var(--s1);
+  /* text-decoration: underline; text-underline-offset: 3px; */
+
+  /* display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  font-size: 16px;
+  font-family: var(--mono); */
+
 }
 
 /* an annotation on the row, not an object in it */
 .tag {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 14px;
   letter-spacing: .08em;
   color: var(--fg-faint);
   white-space: nowrap;
+  --fg-faint: oklch(0.6 0.009 200);  /* 4.60:1 on --card, 4.93:1 on --bg */
 }
 
 .contact {
